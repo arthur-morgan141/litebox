@@ -30,7 +30,7 @@ documentfile = "1.0.1"
 exifinterface = "1.3.7"
 window = "1.3.0"
 
-okhttp = "4.12.0"
+okhttp = "5.5.1"
 okio = "3.9.1"
 coil3 = "3.0.4"
 sqldelight = "2.0.2"
