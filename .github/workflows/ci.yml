@@ -98,7 +98,7 @@ jobs:
           echo "ANDROID_NDK_HOME=${ANDROID_SDK_ROOT}/ndk/28.2.13676358" >> "${GITHUB_ENV}"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Verify 16 KB ELF alignment for native libraries
         run: ./gradlew :core:rustbridge:verify16KbAlignment --console=plain
