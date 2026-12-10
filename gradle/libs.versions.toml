@@ -9,7 +9,7 @@ coreKtx = "1.15.0"
 splashscreen = "1.0.1"
 activityCompose = "1.9.3"
 appcompat = "1.7.0"
-constraintlayout = "2.2.0"
+constraintlayout = "2.2.2"
 drawerlayout = "1.2.0"
 swiperefreshlayout = "1.1.0"
 
