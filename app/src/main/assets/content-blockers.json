@@ -1,0 +1,22 @@
+{
+  "lists": [
+    {
+      "name": "StevenBlack Unified Hosts (Adware + Malware)",
+      "info": "https://github.com/StevenBlack/hosts",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "enabled": true
+    },
+    {
+      "name": "Peter Lowe's Ad and Tracking Server List",
+      "info": "https://pgl.yoyo.org/adservers/",
+      "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
+      "enabled": true
+    },
+    {
+      "name": "URLHaus Malware Domains",
+      "info": "https://urlhaus.abuse.ch/",
+      "url": "https://urlhaus.abuse.ch/downloads/hostfile/",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dark_mode_options">
+        <item>Light</item>
+        <item>Dark</item>
+        <item>System</item>
+    </string-array>
+    <string-array name="position_options">
+        <item>Top</item>
+        <item>Bottom</item>
+    </string-array>
+    <string-array name="time_duration_options">
+        <item>15 minutes</item>
+        <item>30 minutes</item>
+        <item>1 hour</item>
+        <item>3 hours</item>
+        <item>6 hours</item>
+        <item>1 day</item>
+        <item>1 week</item>
+        <item>Never</item>
+    </string-array>
+</resources>

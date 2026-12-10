@@ -1,0 +1,189 @@
+{
+  "apps": [
+    {
+      "name": "DuckDuckGo",
+      "start_url": "https://duckduckgo.com/",
+      "category": "Privacy & Search",
+      "theme_color": "#DE5833",
+      "description": "Private web search without user tracking or personalized ad profiling.",
+      "search_url": "https://duckduckgo.com/?q=%s"
+    },
+    {
+      "name": "Startpage",
+      "start_url": "https://www.startpage.com/",
+      "category": "Privacy & Search",
+      "theme_color": "#6573FF",
+      "description": "Privacy-focused search engine proxying web results without storing search history.",
+      "search_url": "https://www.startpage.com/do/search?q=%s"
+    },
+    {
+      "name": "Ecosia",
+      "start_url": "https://www.ecosia.org/",
+      "category": "Privacy & Search",
+      "theme_color": "#007D3E",
+      "description": "Search engine dedicating surplus revenue to global reforestation projects.",
+      "search_url": "https://www.ecosia.org/search?q=%s"
+    },
+    {
+      "name": "Kagi",
+      "start_url": "https://kagi.com/",
+      "category": "Privacy & Search",
+      "theme_color": "#FFB319",
+      "description": "Ad-free web search with customizable domain rankings and fast summarization.",
+      "search_url": "https://kagi.com/search?q=%s"
+    },
+    {
+      "name": "Wikipedia",
+      "start_url": "https://en.wikipedia.org/",
+      "category": "Reference",
+      "theme_color": "#3366CC",
+      "description": "Free collaborative encyclopedia maintained by volunteer contributors worldwide.",
+      "search_url": "https://en.wikipedia.org/w/index.php?search=%s"
+    },
+    {
+      "name": "Wikimedia Commons",
+      "start_url": "https://commons.wikimedia.org/",
+      "category": "Reference",
+      "theme_color": "#006699",
+      "description": "Open repository of freely usable media files, diagrams, and photography.",
+      "search_url": "https://commons.wikimedia.org/w/index.php?search=%s"
+    },
+    {
+      "name": "OpenStreetMap",
+      "start_url": "https://www.openstreetmap.org/",
+      "category": "Reference",
+      "theme_color": "#7EBC6F",
+      "description": "Community-built open geographic database and interactive world map.",
+      "search_url": "https://www.openstreetmap.org/search?query=%s"
+    },
+    {
+      "name": "MDN Web Docs",
+      "start_url": "https://developer.mozilla.org/",
+      "category": "Reference",
+      "theme_color": "#1B1B1B",
+      "description": "Open web standards documentation for HTML, CSS, JavaScript, and Web APIs.",
+      "search_url": "https://developer.mozilla.org/en-US/search?q=%s",
+      "feed_url": "https://developer.mozilla.org/en-US/blog/rss.xml"
+    },
+    {
+      "name": "GitHub",
+      "start_url": "https://github.com/",
+      "category": "Developer",
+      "theme_color": "#24292F",
+      "description": "Source code hosting, issue tracking, and collaborative software development.",
+      "search_url": "https://github.com/search?q=%s"
+    },
+    {
+      "name": "Codeberg",
+      "start_url": "https://codeberg.org/",
+      "category": "Developer",
+      "theme_color": "#2185D0",
+      "description": "Non-profit Forgejo Git hosting platform dedicated to free and open-source software.",
+      "search_url": "https://codeberg.org/explore/repos?q=%s"
+    },
+    {
+      "name": "crates.io",
+      "start_url": "https://crates.io/",
+      "category": "Developer",
+      "theme_color": "#E57324",
+      "description": "Official Rust package registry for discovering libraries and documentation.",
+      "search_url": "https://crates.io/search?q=%s"
+    },
+    {
+      "name": "Kotlin Docs",
+      "start_url": "https://kotlinlang.org/docs/home.html",
+      "category": "Developer",
+      "theme_color": "#7F52FF",
+      "description": "Official language guide, coroutines reference, and multiplatform manuals."
+    },
+    {
+      "name": "Proton Mail",
+      "start_url": "https://mail.proton.me/",
+      "category": "Productivity",
+      "theme_color": "#6D4AFF",
+      "description": "End-to-end encrypted webmail isolated inside a dedicated browser sandbox."
+    },
+    {
+      "name": "Nextcloud",
+      "start_url": "https://nextcloud.com/",
+      "category": "Productivity",
+      "theme_color": "#0082C9",
+      "description": "Self-hosted file sync, notes, calendar, and collaborative office workspace.",
+      "feed_url": "https://nextcloud.com/blog/feed/"
+    },
+    {
+      "name": "CryptPad",
+      "start_url": "https://cryptpad.fr/",
+      "category": "Productivity",
+      "theme_color": "#4591C4",
+      "description": "Zero-knowledge encrypted collaborative documents, spreadsheets, and whiteboards."
+    },
+    {
+      "name": "Hacker News",
+      "start_url": "https://news.ycombinator.com/",
+      "category": "News",
+      "theme_color": "#FF6600",
+      "description": "Technology, computer science, and engineering links with community discussion.",
+      "feed_url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "name": "Lobsters",
+      "start_url": "https://lobste.rs/",
+      "category": "News",
+      "theme_color": "#AC130D",
+      "description": "Computing-focused link aggregation with topic tags and technical commentary.",
+      "feed_url": "https://lobste.rs/rss"
+    },
+    {
+      "name": "Wikinews",
+      "start_url": "https://en.wikinews.org/",
+      "category": "News",
+      "theme_color": "#3366BB",
+      "description": "Open-content collaborative journalism covering world events and science.",
+      "feed_url": "https://en.wikinews.org/w/index.php?title=Special:NewsFeed&feed=rss"
+    },
+    {
+      "name": "Mastodon",
+      "start_url": "https://mastodon.social/",
+      "category": "Social",
+      "theme_color": "#6364FF",
+      "description": "Decentralized ActivityPub microblogging network free of algorithmic feeds."
+    },
+    {
+      "name": "Lemmy",
+      "start_url": "https://lemmy.world/",
+      "category": "Social",
+      "theme_color": "#00BC8C",
+      "description": "Federated open-source link aggregator and community discussion forums."
+    },
+    {
+      "name": "Bluesky",
+      "start_url": "https://bsky.app/",
+      "category": "Social",
+      "theme_color": "#1185FE",
+      "description": "Open AT Protocol social web client with chronological timelines and custom feeds."
+    },
+    {
+      "name": "Internet Archive",
+      "start_url": "https://archive.org/",
+      "category": "Media",
+      "theme_color": "#428BCA",
+      "description": "Non-profit digital library preserving books, audio, software, and web history.",
+      "search_url": "https://archive.org/search?query=%s"
+    },
+    {
+      "name": "PeerTube",
+      "start_url": "https://joinpeertube.org/",
+      "category": "Media",
+      "theme_color": "#F1680D",
+      "description": "Decentralized open-source video streaming network powered by ActivityPub."
+    },
+    {
+      "name": "LibriVox",
+      "start_url": "https://librivox.org/",
+      "category": "Media",
+      "theme_color": "#3B7A57",
+      "description": "Free public-domain audiobooks read by volunteers around the world."
+    }
+  ]
+}

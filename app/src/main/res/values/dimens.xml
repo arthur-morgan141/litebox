@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="def_drawer_elevation">10.0dp</dimen>
+    <dimen name="drawer_width">360.0dp</dimen>
+    <dimen name="splashscreen_icon_mask_size_no_background">410.0dp</dimen>
+    <dimen name="splashscreen_icon_mask_stroke_no_background">109.0dp</dimen>
+    <dimen name="splashscreen_icon_size_no_background">288.0dp</dimen>
+</resources>

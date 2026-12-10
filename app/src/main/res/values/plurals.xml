@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="reading_time_remaining_minutes">
+        <item quantity="one">%1$d min read</item>
+        <item quantity="other">%1$d min read</item>
+    </plurals>
+    <plurals name="x_hosts">
+        <item quantity="one">%1$d host</item>
+        <item quantity="other">%1$d hosts</item>
+    </plurals>
+    <plurals name="x_new_notifications">
+        <item quantity="one">1 new notification</item>
+        <item quantity="other">%1$d new notifications</item>
+    </plurals>
+    <plurals name="active_lite_apps_count">
+        <item quantity="one">1 active Lite App</item>
+        <item quantity="other">%1$d active Lite Apps</item>
+    </plurals>
+</resources>
