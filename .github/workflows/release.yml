@@ -48,17 +48,34 @@ jobs:
         with:
           workspaces: rust
 
-      - name: Install cargo-ndk
-        uses: taiki-e/install-action@cargo-ndk
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Install cargo-ndk v4.1.2
+        run: |
+          CARGO_NDK_VERSION="4.1.2"
+          TARBALL="${RUNNER_TEMP}/cargo-ndk-v${CARGO_NDK_VERSION}.tgz"
+          curl -fsSL \
+            "https://github.com/bbqsrc/cargo-ndk/releases/download/v${CARGO_NDK_VERSION}/cargo-ndk-x86_64-unknown-linux-musl-v${CARGO_NDK_VERSION}.tgz" \
+            -o "${TARBALL}"
+          echo "dc148bebbfcd7d5355e9858530d5a69c20ce69cf3268c54b9f63c60cb4c9a966  ${TARBALL}" | sha256sum -c -
+          mkdir -p "${HOME}/.cargo/bin"
+          tar -xzf "${TARBALL}" --strip-components=1 -C "${HOME}/.cargo/bin"
+          rm -f "${TARBALL}"
+          cargo ndk --version
 
       - name: Install Android SDK 36, Build-Tools 36.0.0, and NDK 28.2.13676358
         run: |
-          yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager "platforms;android-36" "build-tools;36.0.0" "ndk;28.2.13676358"
-          echo "ANDROID_NDK_HOME=${ANDROID_HOME}/ndk/28.2.13676358" >> "${GITHUB_ENV}"
+          ANDROID_SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMANAGER="$(command -v sdkmanager || find "${ANDROID_SDK_ROOT}/cmdline-tools" -maxdepth 3 -type f -name sdkmanager | sort -V | tail -n 1)"
+          if [ -z "${SDKMANAGER}" ] || [ ! -x "${SDKMANAGER}" ]; then
+            echo "sdkmanager not found under ${ANDROID_SDK_ROOT}"
+            exit 1
+          fi
+          yes | "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" --licenses >/dev/null || true
+          "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" \
+            "platforms;android-36" \
+            "build-tools;36.0.0" \
+            "ndk;28.2.13676358"
+          echo "ANDROID_HOME=${ANDROID_SDK_ROOT}" >> "${GITHUB_ENV}"
+          echo "ANDROID_NDK_HOME=${ANDROID_SDK_ROOT}/ndk/28.2.13676358" >> "${GITHUB_ENV}"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
