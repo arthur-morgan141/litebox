@@ -68,8 +68,18 @@ jobs:
         with:
           workspaces: rust
 
-      - name: Install cargo-ndk
-        uses: taiki-e/install-action@cargo-ndk
+      - name: Install cargo-ndk v4.1.2
+        run: |
+          CARGO_NDK_VERSION="4.1.2"
+          TARBALL="${RUNNER_TEMP}/cargo-ndk-v${CARGO_NDK_VERSION}.tgz"
+          curl -fsSL \
+            "https://github.com/bbqsrc/cargo-ndk/releases/download/v${CARGO_NDK_VERSION}/cargo-ndk-x86_64-unknown-linux-musl-v${CARGO_NDK_VERSION}.tgz" \
+            -o "${TARBALL}"
+          echo "dc148bebbfcd7d5355e9858530d5a69c20ce69cf3268c54b9f63c60cb4c9a966  ${TARBALL}" | sha256sum -c -
+          mkdir -p "${HOME}/.cargo/bin"
+          tar -xzf "${TARBALL}" --strip-components=1 -C "${HOME}/.cargo/bin"
+          rm -f "${TARBALL}"
+          cargo ndk --version
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
@@ -98,7 +108,7 @@ jobs:
           fi
 
           ZIPALIGN="${ANDROID_HOME}/build-tools/36.0.0/zipalign"
-          APKANALYZER="${ANDROID_HOME}/cmdline-tools/latest/bin/apkanalyzer"
+          APKANALYZER="$(command -v apkanalyzer || echo "${ANDROID_HOME}/cmdline-tools/latest/bin/apkanalyzer")"
 
           "${ZIPALIGN}" -c -P 16 -v 4 app/build/outputs/apk/debug/app-debug.apk >/dev/null
           "${ZIPALIGN}" -c -P 16 -v 4 app/build/outputs/apk/release/app-release-unsigned.apk >/dev/null
