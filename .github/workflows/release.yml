@@ -52,7 +52,7 @@ jobs:
         uses: taiki-e/install-action@cargo-ndk
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Install Android SDK 36, Build-Tools 36.0.0, and NDK 28.2.13676358
         run: |
